@@ -1,0 +1,19 @@
+# Test: Fix Plugin Names (Remove Emojis)
+
+## Call the endpoint to fix plugin names
+POST http://localhost:8090/api/plugins/fix-names
+Authorization: Bearer {{jwtToken}}
+Content-Type: application/json
+
+###
+
+## Verify the fix - check marketplace
+GET http://localhost:8090/api/plugins/marketplace
+Content-Type: application/json
+
+###
+
+## Verify the fix - check installed plugins
+GET http://localhost:8090/api/plugins/installed
+Authorization: Bearer {{jwtToken}}
+Content-Type: application/json
